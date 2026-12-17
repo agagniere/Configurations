@@ -33,7 +33,7 @@ function go_install_latest()
 	gum log --time TimeOnly --structured --level info $name version $version
 }
 
-go install github.com/charmbracelet/gum@latest
+go install charm.land/gum/v2@latest
 gum log --time TimeOnly --structured --level info gum version latest
 
 cargo_install_latest github.com typst/typst typst-cli
@@ -47,7 +47,8 @@ cargo_install_latest github.com typstyle-rs/typstyle
 
 go_install_latest github.com/mikefarah/yq/v4 yq
 go_install_latest github.com/tomwright/dasel/v3/cmd/dasel
-go_install_latest github.com/charmbracelet/glow/v2 glow
+go_install_latest charm.land/glow/v3 glow
+go_install_latest github.com/charmbracelet/crush
 go_install_latest github.com/google/go-jsonnet/cmd/jsonnet
 go_install_latest github.com/google/go-jsonnet/cmd/jsonnet-lint
 go_install_latest github.com/google/go-jsonnet/cmd/jsonnetfmt
